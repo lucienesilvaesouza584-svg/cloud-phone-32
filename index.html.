@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloud Phone 32</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;background:#080d19;color:white;
+  font-family:Arial,sans-serif;padding:22px
+}
+h1{color:#42baff;font-size:28px}
+.card{
+  background:#131d30;border:1px solid #263b59;
+  border-radius:16px;padding:18px;margin:18px 0
+}
+.status{color:#ffcf55}
+button{
+  width:100%;padding:16px;border:0;border-radius:12px;
+  background:#1689ed;color:white;font-size:17px;
+  font-weight:bold;margin-top:12px
+}
+small{color:#9eacc2}
+</style>
+</head>
+<body>
+<h1>☁️ Cloud Phone 32</h1>
+<p>Seu celular Android na nuvem.</p>
+
+<div class="card">
+  <h3>📶 Conexão</h3>
+  <p id="network">Verificando conexão...</p>
+  <small>Use Wi-Fi para economizar seus dados móveis.</small>
+</div>
+
+<div class="card">
+  <h3>📱 Servidor Android</h3>
+  <p class="status">● Servidor ainda não configurado</p>
+  <p>O celular remoto ainda não está disponível.</p>
+  <button onclick="connect()">Conectar</button>
+</div>
+
+<div class="card">
+  <h3>⚙️ Modo econômico</h3>
+  <label><input type="checkbox" id="eco"> Ativar modo econômico</label>
+  <p><small>Futuramente reduzirá a qualidade da transmissão.</small></p>
+</div>
+
+<div class="card">
+  <h3>🚀 Próximas etapas</h3>
+  <p>✓ Aplicativo criado</p>
+  <p>✓ Interface inicial</p>
+  <p>○ Servidor Android</p>
+  <p>○ Transmissão de vídeo</p>
+  <p>○ Teste de compatibilidade 32 bits</p>
+</div>
+
+<script>
+function connect(){
+ alert("Servidor Android ainda não configurado. Esta é uma versão de demonstração.");
+}
+const c=navigator.connection;
+document.getElementById("network").textContent =
+ c && c.type === "wifi" ? "Wi-Fi detectado" :
+ "Conexão detectada. Confirme se está usando Wi-Fi.";
+</script>
+</body>
+</html>
